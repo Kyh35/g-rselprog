@@ -1,0 +1,40 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Security.Claims;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace _28._04_lab
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+        bool çiz; int x1, y1;
+
+        private void timer1_Tick(object sender, EventArgs e)
+        {
+
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+            x1 = 50;  // Başlangıç X konumu
+            y1 = 50;  // Başlangıç Y konumu
+        }
+
+        private void Form1_Paint(object sender, PaintEventArgs e)
+        {
+            SolidBrush f = new SolidBrush(Color.Aqua); // fill
+            e.Graphics.FillPie(f, x1, y1, 80, 80, 0, 90);
+            f.Dispose();
+        }
+    }
+}

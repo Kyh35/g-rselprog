@@ -1,0 +1,95 @@
+YAŞAR ÜNİVERSİTESİ
+
+--- Page Break ---
+
+▪Program yazarken belli bir işiyapan kod bloğunu birkaç kez kullanmak
+gerekebilir .Bunun için aynı kodları tekrar yazmak yerine bunu birmetot olarak
+hazırlarız veihtiyaç duyduğumuz yerde metot ismi ileçağırarak çalıştırabiliriz .Bu
+dahem daha azkod yazma imkanı sağlarhem deolası değişikliklerde hata yapma
+olasılığınıazaltır .
+
+--- Page Break ---
+
+▪Metotlar aşağıdaki gibi tanımlanabilir :
+(erişilebilirlik) Void / veritipi metot_adı (parametreler)
+{
+komutlar;
+}
+▪Veritipi :metodun geriye döndürece ğideğerin tipidir .Metot geriye değerdöndürmüyorsa Void yazılır .
+▪Metot_adı :Metoda verilen isimdir .Metot yazıldıktan sonra buisimle çağırılır .
+▪Parametreler :metot içinde gerekli hesaplamaların yapılması için dışarıdan verilebilecek değerlerdir .Parametre
+yazmak zorunlu değildir.
+▪Erişilebilirlik :Private (sadece oformdan erişilir) yadaPublic (tüm formlardan erişilir).Y azılmazsa varsayılan olarak
+Private alınır .
+
+--- Page Break ---
+
+▪Geri (ana programa) de ğer döndürmeyen fonksiyonlardır.
+void temizle()
+{
+textBox1.Clear(); textBox2.Clear();
+}
+▪Void fonksiyonlarda return ifadesi zorunlu değildir.Eğeristenilirse, metottan çıkmak için return
+ifadesi kullanılabilir .
+void sil(bool cev)
+{
+if(cev==false ) return ;  // cevdeğişkeni false ise metodun geri kalanı çalı şmaz
+komutlar…
+}
+
+--- Page Break ---
+
+PARAMETREL İFONKSİYONLAR
+▪Bazı işlemleri yaparken, fonksiyon içinde kullanılacak değerler gerekir .
+▪Fonksiyonun kullanaca ğıbudeğerlere parametre denir .
+▪Örneğin2sayının toplamını yapan fonksiyona bu2sayıyı göndermemiz gerekiyor .
+inttopla( inta,intb)
+{
+inttoplam= a+b;
+txtToplam .Text =toplam .ToString ();
+return toplam ;
+}
+
+--- Page Break ---
+
+▪Metot tanımlarken dikkat edilmesi gereken birkonu dametotların sadece kendi
+işlerini yapacak şekilde tasarlanmalarıdır .Y ani birmetoda hem toplama işlemi hem
+desonucu yazdırma görevi verilmemelidir .Budurum metodun kullanışlıolmasını
+engeller .Önceki örnekte aşağıdaki satır metodu Textbox kontrolüne bağımlı hale
+getirdiğinden fonksiyonel olma özelliğiniyitirmiştir.
+txtToplam .Text =toplam .ToString ();
+
+--- Page Break ---
+
+intkareal (inta)
+{
+intsonuc =a*a ;
+return sonuc ;
+}private void Y az( int[] dizi)
+{
+foreach (intiindizi)
+listBox1.Items.Add(i);
+}
+
+--- Page Break ---
+
+Metot tanımlandıButton_click olayında Metot 
+çağrıldı / kullanıldı.Min/Max değeri girilmezse 
+varsayılan de ğerlerle çalı şır
+
+--- Page Break ---
+
+▪Method Overload (metotları aşırıyükleme), bir
+metodun birden fazla, farklı parametre imzası
+almasıdır .Y asHesapla ismi kullanılarak yandaki
+metotların ikisi de çağırılabilir .Eğer metoda
+DateTime tipinde birdeğergönderilirse ilkmetot,
+inttipinde bir değergönderilirse ikinci metot
+çalışacaktır .Visual Studio’ da bir metodun kaç
+overload’u olduğugörülebilir (IntelliSense ok
+tuşları) .Overload’ların kullanım nedeni yazılımcıyı
+metot kargaşasından kurtarmaktır .
+
+
+--- Page Break ---
+

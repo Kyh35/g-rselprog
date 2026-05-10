@@ -1,0 +1,384 @@
+
+
+====================
+--- MBBP 1208-Görsel Programlama-10.pdf ---
+====================
+GÖRSEL PROGRAMLAMA
+YAŞAR ÜNİVERSİTESİ
+▪Grafik uygulamaları kısaca, form üzerine geometrik şekilleri vegrafikleri çizdirme
+işlemleri olarak adlandırılabilir .
+▪GDI+ :GDI+ ikiboyutlu vektör grafikler, görüntüleme, tipografi gibi işlemleri
+gerçekle ştirmek için geliştirilmiştirve Windows XP işletim sisteminin bir
+parçasıdır .GDI+, GDI (Graphic Device Interface )'nınyeni özellikler eklenerek ve
+varolan özellikleri optimize edilerek geliştirilmişyenişeklidir .
+▪GDI+ bitmap ,birgrafikşekli veonun özelliklerine aitpixel verilerinin birleşiminden
+oluşur.Bir bitmap ,pixel veriler tarafından tanımlanmı şşekiller ileçalışmak için
+kullanılan birsınıftır .Busınıf bmp ,gif,jpeg ,exif,png,tiffdosya türlerini destekler .
+➢Bitmap(resim As Image)
+Resim :Üzerinde çalışılacak olan resim dosyasının belirlenmesini sağlayan, Image türündeki
+parametredir .
+➢Bitmap( dosyayolu As String ):
+Dosyayolu :Üzerinde çalışılacak olan resim dosyasının dosya yolunun belirlenmesini sağlayan,
+String türündeki parametredir .
+▪BirGDI+ çizim yüzeyini içerir .Çizimlerin birçoğuGraphics sınıfından oluşturulan
+nesnenin metotları yardımı ileyapılır .Formun Paint olayında çizimler yapılabilir .
+▪Aşağıdaki tablolarda ismi Draw ilebaşlayan metotların Fillilebaşlayan halleri de
+mevcuttur .
+
+
+====================
+--- MBBP 1208-Görsel Programlama-11.pdf ---
+====================
+GÖRSEL PROGRAMLAMA
+YAŞAR ÜNİVERSİTESİ
+▪Program yazarken belli bir işiyapan kod bloğunu birkaç kez kullanmak
+gerekebilir .Bunun için aynı kodları tekrar yazmak yerine bunu birmetot olarak
+hazırlarız veihtiyaç duyduğumuz yerde metot ismi ileçağırarak çalıştırabiliriz .Bu
+dahem daha azkod yazma imkanı sağlarhem deolası değişikliklerde hata yapma
+olasılığınıazaltır .
+▪Metotlar aşağıdaki gibi tanımlanabilir :
+(erişilebilirlik) Void / veritipi metot_adı (parametreler)
+{
+komutlar;
+}
+▪Veritipi :metodun geriye döndürece ğideğerin tipidir .Metot geriye değerdöndürmüyorsa Void yazılır .
+▪Metot_adı :Metoda verilen isimdir .Metot yazıldıktan sonra buisimle çağırılır .
+▪Parametreler :metot içinde gerekli hesaplamaların yapılması için dışarıdan verilebilecek değerlerdir .Parametre
+yazmak zorunlu değildir.
+▪Erişilebilirlik :Private (sadece oformdan erişilir) yadaPublic (tüm formlardan erişilir).Y azılmazsa varsayılan olarak
+Private alınır .
+▪Geri (ana programa) de ğer döndürmeyen fonksiyonlardır.
+void temizle()
+{
+textBox1.Clear(); textBox2.Clear();
+}
+▪Void fonksiyonlarda return ifadesi zorunlu değildir.Eğeristenilirse, metottan çıkmak için return
+ifadesi kullanılabilir .
+void sil(bool cev)
+{
+if(cev==false ) return ;  // cevdeğişkeni false ise metodun geri kalanı çalı şmaz
+komutlar…
+}
+PARAMETREL İFONKSİYONLAR
+▪Bazı işlemleri yaparken, fonksiyon içinde kullanılacak değerler gerekir .
+▪Fonksiyonun kullanaca ğıbudeğerlere parametre denir .
+▪Örneğin2sayının toplamını yapan fonksiyona bu2sayıyı göndermemiz gerekiyor .
+inttopla( inta,intb)
+{
+inttoplam= a+b;
+txtToplam .Text =toplam .ToString ();
+return toplam ;
+}
+▪Metot tanımlarken dikkat edilmesi gereken birkonu dametotların sadece kendi
+işlerini yapacak şekilde tasarlanmalarıdır .Y ani birmetoda hem toplama işlemi hem
+desonucu yazdırma görevi verilmemelidir .Budurum metodun kullanışlıolmasını
+engeller .Önceki örnekte aşağıdaki satır metodu Textbox kontrolüne bağımlı hale
+getirdiğinden fonksiyonel olma özelliğiniyitirmiştir.
+txtToplam .Text =toplam .ToString ();
+
+
+====================
+--- MBBP 1208-Görsel Programlama-3.pdf ---
+====================
+GÖRSEL PROGRAMLAMA
+YAŞAR ÜNİVERSİTESİ
+▪Bubölümde çok kullanılan kontrolleri, özeliklerini, metotlarını veolaylarını
+öğreneceğiz.
+Name (nesnenin adını belirler)
+Text (kontrolün üzerindeki metin)
+Enabled (kontrolü devre dışıbırakmak için“false ”yapılır .)
+Size (kontrolün boyutu)
+Tabindex (tabtuşuna basılarak nesneleri seçme sırası)
+Visible (false olursa kontrol görünmez)
+▪Click (nesneye tıklandığında ilgili prosedürün çalışmasını sağlar)
+▪Doubleclick (çift tıklandığında)
+▪Changed (özellik değiştiğinde)
+▪Leave (kontrol odağıkaybetti ğinde)
+▪FormClosed //Form kapandı ğında çalışır
+▪Load //Form açıldığında çalışır
+▪GotFocus //Kontrole gelindiğinde çalışır
+▪LostFocus //Kontrolden ayrıldığında çalışır
+▪CheckedChanged //Radio veya Checkbox’ın durumu değiştiğinde çalışır
+▪Focus (nesneye odaklanılır)
+▪Clear (içerik temizlenir)
+▪Hide (nesneyi gizler)
+▪Show (nesneyi gösterir)
+▪Performclick (butona tıklanmışgibi etki yapar veilgili prosedür çalışır)
+▪Form, kullanıcı arabirimini oluşturan kontroller için birtürzemindir .
+▪Tüm kontroller form üzerinde bulunur .
+
+
+====================
+--- MBBP 1208-Görsel Programlama-5.pdf ---
+====================
+GÖRSEL PROGRAMLAMA
+YAŞAR ÜNİVERSİTESİ
+Kullanıcıların on/off veya true/false ayarı yapmasına izin verilir .
+Checkbox kontrolün seçildiğini, yani “on” olduğunu belirtmek için onay işareti  
+koyulur.
+Radio kontrolünde ise seçmek için kontrole birdaire koyulur.
+Text (görünen açıklama metni)
+Checked (kontrol seçilmişseözellik “true ”aksi takdirde “false ”olur) .Varsayılan
+olarak “false”dır .
+Checkstate (checkbox’ın durumunu tespit eder .“Checked ”ise işaretlenmi ş,
+“unchecked ”iseişaretlenmemi ştir.
+
+
+====================
+--- MBBP 1208-Görsel Programlama-6.pdf ---
+====================
+GÖRSEL PROGRAMLAMA
+YAŞAR ÜNİVERSİTESİ
+▪Programımıza birListBox ekleyelim veiçinde de3renkiçeren eleman olsun .Ardından bir
+buton ekleyelim vebutonatıklandığında listedeki seçili renk formumuzun arka plan rengi
+olsun .
+
+Not: Aynı soruyu buton kullanmadan yapınız.
+▪Try…catch yapısı uygulamada hata oluştuğunda yapılması istenilen kodların yazıldığıtryvecatch isimli bloklardan
+oluşanbiryapıdır .Try bloğunda hata vermesi muhtemel kodlar yeralır.Eğerbirhata oluşursa uygulama hata oluşan
+satırda durup hata vermez, bunun yerine catch bloğuiçindeki kodlar çalışmaya başlar.Catch bloğundaki kodlar
+çalıştıktan sonra uygulama try…catch yapısı altındaki kodlardan çalışmaya devam eder .
+try
+{
+//hata vermesi muhtemel kodlar
+}
+catch
+{
+//hata verdiğindeçalışacak kodlar
+}
+finally
+{
+//try veya catch bloğundan sonraçalışacak kodlar
+}
+➢Bukomutlar herhangi birkodu belirli kereler veya birşartgerçekle şinceye kadar
+tekrarlamak için kullanılır .
+▪FOR
+▪WHILE
+▪DO-WHILE
+▪FOREACH
+
+
+====================
+--- MBBP 1208-Görsel Programlama-7_FormEklemeTimer.pdf ---
+====================
+GÖRSEL PROGRAMLAMA
+YAŞAR ÜNİVERSİTESİ
+▪Proje ye yeni bir form eklemek  için: 
+Project --> Add Form --> Form (Windows Forms) 
+
+▪Proje ye ekle nen formu Solution Explorer'dan görebilir, üzerine  sağ tıklayıp
+istediğimiz zaman silebilir veya yeniden adlandırabiliriz .
+
+▪Şimdi eklediğimiz buformu çalışma sırasında gösterelim .1.forma bir buton
+ekleyelim vebubutona tıklandığında 2.form ekranda görünsün .Bunu yapmak için
+yeni formun tipinde birnesne yaratıp, Show() komutunu kullanmamız gerekir .
+
+▪Formları kapatmak veya gizlemek için, Hide ()komutunu kullanabiliriz .Örneğin,
+Form 2açıldığında, Form 1'iekranda görmek istemiyorsak, Form 1'in“Göster” adlı
+butonuna kendisini gizleme kodu ekleyebiliriz .
+
+▪Bir formda tanımlanan bir de ğişkenin diğer formlarda da kullanılabilir olması 
+istenirse, de ğişken tanımlandı ğı formda Public Static olarak tanımlanmalıdır. Ba şka 
+formdan de ğişkene ula şmak içinse FormAdı.de ğişkenşeklinde yazılmalıdır.
+
+
+
+====================
+--- MBBP 1208-Görsel Programlama-8.pdf ---
+====================
+GÖRSEL PROGRAMLAMA
+YAŞAR ÜNİVERSİTESİ
+▪Visual C#'da aynı türden birden fazla değişken yaratmak istiyorsak, bu
+değişkenlere tektekisim verip yazmak, değişken sayısı büyüdükçe gittikçe yorucu
+olacağıiçin odeğişken tipine aitdiziler yaratırız .
+➢int[]sayı_dizisi =new int[10]; 10tane integer içeren birsayı dizisi .
+➢double []kesirli =new double [12]; 12tane double (kesirli sayı) içeren
+birsayı dizisi .
+➢string []yazı_dizisi =new string [25]; 25eleman içeren birstring dizisi .
+▪Tanımlanan dizilerin eleman sayıları başlangıçta belirtilmeyebilir .
+➢int[]sayılar =new int[];
+▪Dizi elemanlarının indexi 0'dan başlar.0indexli eleman ilkelemandır .Son elemanın
+indexi isedizinin eleman sayısının 1eksiğineeşittir.
+➢Double []kesirli =new double [8];
+➢kesirli[ 0]=4.2;//ilkeleman
+➢kesirli[ 1]=3.8;//2.eleman ...
+➢kesirli[ 7]=8.9;//soneleman
+▪Bir diziye sadece kendi tipinde de ğişkenler atanabilir. Örne ğin;
+▪int[] sayi_dizisi = new int[20];
+➢sayı_dizisi [4] = 72;   //do ğru
+➢sayı_dizisi [4] = 'K'; //yanlı ş
+▪string yazı_dizisi = new string [23];
+➢yazı_dizisi [2] = “ Görsel Programlama “;   //do ğru
+➢yazı_dizisi [2] = 43.8 ; //yanlı ş
+▪Eğer dizinin  eleman sayısı başlangıçta bilinmiyor, kullanıcının  vereceği, fonksiyondan
+dönen yadaprogram çalışmasırasında belirlenecek dinamik birdeğerolacaksa bu
+durumda şunu yapabiliriz :
+▪Diziyi başlangıçta eleman sayısını belirtmeden tanımlar, daha sonra eleman sayısı
+verildiğinde busayıyı birdeğişken aracılığıyla dizinin eleman sayısına atarız .Örneğin;
+int[]ogrenci ;
+intsayı;
+sayı =Convert .ToInt 32(TextBox 1.Text) ;
+Ogrenci =new int[sayı] ;
+▪Eğeristenirse dizinin elemanlarına SetValue metodu kullanılarak da değer
+atanabilir .Bumetot 2parametre alır.
+➢SetValue (atanılacak değer,index )
+▪Örneğin;
+string []ogrenci =new ogrenci [5];
+ogrenci .SetValue (“Onur”, 0);
+ogrenci .SetValue (“Bige”, 1);
+
+
+====================
+--- MBBP 1208-Görsel Programlama-9.pdf ---
+====================
+GÖRSEL PROGRAMLAMA
+YAŞAR ÜNİVERSİTESİ
+▪MenuStrip kontrolü Menü tasarımı yapmak amacıyla kullanılmaktadır .Bukontrol
+sayesinde projelere istenilen doğrultuda tasarlanan menü yerleştirebilir .MenuStrip
+kontrolü Toolbox üzerinde çifttıklama yöntemiyle yadasürükle bırak yöntemiyle
+Form üzerine taşınabilir .Diğerkontrollerden farklı olarak MenuStrip kontrolü, Form
+üzerine eklenmeyip Visual Studio IDE penceresinin altında bulunan panele
+eklenecektir .
+▪Enabled: İlgili menü öğesini aktif veya pasif yapmak için kullanılır, varsayılan değeri True. Bazen 
+bazı uygulamalarda  yaptığınız işe veya işlem adımına göre menüdeki  her alan aktif değildir, işte 
+bu gibi durumlarda başvurulan bir özelliktir.
+▪Image :Menünün soltarafına birresim eklemek için kullanılır .Örnek olarak Kaydet seçeneğinin
+solunda yeralan disket simgesi gibi.
+▪Checked: Menü öğesinin  hemen soluna checked  yani onay, işareti ekler. Varsayılan  olarak False.
+▪CheckOnClick: Varsayılan  olarak değeri False. Menü öğelerinin  fare ile tıklandığında seçili
+olması veya seçiliyse seçimin kaldırılması gibi durumlarda kullanılır, buamaçla kullanılacak ise
+varsayılan değeriTrue olarak değiştirilmelidir .
+▪ShowShortcutKeys :Varsayılan değeriTrue’dur .Menüdeki öğeye atanan kısayol
+tuşlarının kullanılabilmesine olanak sağlar.
+▪ShortcutKeys :Seçili olan menü elemanı için kısayol tuşuatanmasını sağlar.
+▪ToolTipText :Menüdeki elemanlar ileilgili açıklama metni eklenmesine olanak
+sağlar.Mouse ileilgili menünün üzerine gelinip beklenildi ğinde ToolTipText
+özelliğineyazılan açıklama ekranda görünür .
+▪Toolstrip kullanımı Menustrip kullanımı ilebenzerlik gösterir .Fakat adlarından da
+anlaşılacağıüzere Toolstrip bir menü oluşturma aracı değildir.Toolstrip araç
+çubuğuoluşturmamızı sağlar.Menustrip’ten farklı olarak destekledi ğinesneler
+vardır :
+➢ToolStripButton , ToolStripSeparator , ToolStripLabel , ToolStripDropDownButton , 
+ToolStripSplitButton , ToolStripTextBox , ToolStripComboBox
+▪Microsoft firması tarafından İngilizce Multiple Document Interface kelimelerinin
+başharflerinden oluşturulmuşbir kavramdır .Türkçe karşılığıçoklu doküman
+arayüzü anlamına denk gelmektedir .Y ani MDI formlar birana pencere altında bu
+ana pencereye bağlıolarak bir veya birden fazla çocuk pencere çalıştırabilen
+yapılardır .
+
+
+====================
+--- MBBP1208-DONEMSONUCALISMASI_26.pdf ---
+====================
+DÖNEM SONU ÇALIŞMASI  
+1) Aşağıdaki formu tasarlayınız. Öğrenci bilgileri GroupBox’ı içinde Öğrenci Ad -Soyad ve Öğrenci No 
+şeklinde 2 Label ve 2 TextBox olsun. İşlemler GroupBox’ı içinde Ekle -Sil-Temizle butonları olsun. 
+Öğrenciler GroupBox’ı  içinde biri öğrenci ad -soyad diğeri öğrenci no için 2 tane Listbox olsun. Ekle 
+butonuna basıldığında Textbox içindeki bilgileri Listbox içine eklesin (ad -soyad birinciye, numara 
+ikinciye). Sil butonuna basıldığında Listbox’da seçili olan kişiyi (TextBox’d a yazan olan kişiyi) silsin 
+(Ad-soyad ve numara birlikte). Temizle butonu ise tüm listeyi temizlesin. Toplam kayıt adlı Label 
+işlemler sonucunda güncellensin.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+2) İçinde  bir adet buton, bir adet textbox ve bir adet listbox bulunan bir windows form u ygulaması 
+hazırlayın. Textbox içine girilen para miktarı için butona basıldığında kaçar adet 200TL, 100TL, 50TL, 
+20TL, 10TL, 5TL, 1TL olduğunu bulup listbox içine yazdıran programı tasarlayınız. (örn. 770 TL = 3 tane 
+200TL, 1tane 100TL, 1tane 50TL, 1tane 2 0TL  )  
+3) Formun metninde “Rengarenk” yazsın. Üzerlerinde sırasıyla beyaz, mor, sarı ve turkuaz yazılı 4          
+buton olsun. Bu butonların her birine  çift tıklandığında formun arkaplanı buton üzerinde yazan renge 
+bürünsün . 
+4) Formda 2 Label (Kullanıcı adı, şif re), 2 TextBox ve 1 Button (Giriş, aktif değil) olsun. Kullanıcı adı: 
+“student”, şifre: “yasar20” olmak üzere şifre girişinde girilen karakter ‘*’ olarak görülsün. Şifre 3 kez 
+yanlış girilirse Kullanıcı adı ve şifre kutularını temizle nsin, Giriş butonu görünmez olsun  ve 20sn bilgi 
+girişine izin vermesin.  Kullanıcı adı ve şifre doğru ise “Giriş” butonu aktif olsun ve basıldığında “Giriş 
+Başarılı” mesajını göstersin . 
+5) Kullanıcının girdiği T.C. Kimlik numarasının geçerli olup olmadığını kontrol eden bir metot 
+hazırlayın. Geçerli bir T.C. Kimlik numaras ı 11 hanelidir;  son hanesi çift sayı olmalıdır,  ayrıca  ilk 10 
+hanenin toplamının birler basamağındaki rakam kimlik numarasını n son hanesindeki rakama eşit 
+olmalıdır.  
+6) Kullanıcının TextBox kontrolüne girdiği şifreyi  belirli kriterleri kullanarak zayıf, orta , kuvvetli şifre 
+olarak tanımlayan bir uygulama hazırlayın.  
+Kriterler:  
+• Girilen şifre 6 karakterden az ise zayıf şifredir.  
+
+• Karakter sayısı 6 veya daha fazla ise  
+• Sadece sayılardan veya sadece harflerden oluşuyorsa z ayıf şifredir.  
+• Rakam ve harflerden oluşuyorsa orta kuvvetlidir.  
+• Rakam, harf ve alfa numerik  (*,?,+,&,…) karakterler içeriyorsa kuvvetli şifredir.  
+7) Girilen sayı dizisindeki  (100 elemanlı rastgele sayı dizisi oluşturun)  tek sayıları ayrı bir dizide  
+sıralayan  bir uygulama hazırlayın.  
+8) Bir TextBox’a sayı girilirken, girilen sayıyı basamaklara ayıran ve aralarına nokta koyan uygulamayı 
+yazın. (Basamaklar üçer üçer ayrılacak ve aralarına nokta koyulacaktır. Bu işlem rakamlar girilirken 
+yapılacaktır. 1000000 girilirse  1.000 .000  diye yazmalı .) 
+9) TextBox  içine girilen bir kelimenin büyük ünlü uyumuna uyup uymadığını belirten bir metot  
+hazırlayın.  
+10) Kullanıcının girdiği metni boşluklara göre kelime kel ime ayıran, tüm harflerini büyük harfe çeviren 
+ve tüm harflerini küçük harfe çeviren bir uygulama hazırlayınız. 3 işlemi de ayrı ayrı fonksiyonlar  
+içinde yapın ve ana prog ramdan  bu fonksiyonları çağırın.  
+11) Aşağıdaki kod parçasının işlevini kısaca açıklayınız.  
+ 
+private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)  
+        { 
+            switch (comboBox1.SelectedIndex)  
+            { 
+                case 0:  
+                    amiralGemisi++;  
+                    shipColor = Color.Green;  
+                    break;  
+                case 1:  
+                    kruvazor++;  
+                    shipColor = Color.Blue;  
+                    break;  
+                case 2:  
+                    muhrip++;  
+                    shipColor = Color.Violet;  
+                    break;  
+                case 3:  
+                    denizalti++;  
+                    shipColor = Color.Yellow;  
+                    break;  
+            }     
+        } 
+12) Aşağıdaki kod parçasının işlevini açıklayınız.  
+ 
+int s = 0;  
+int x1,y1,x2,y2,x3,y3;  
+Point p1, p2, p3;  
+private void Form1_MouseClick(object sender, MouseEventArgs e)  
+{  
+s++;  
+Graphics g;  
+g = this.CreateGraphics();  
+Pen p = new Pen(Color.Red, 3);  
+SolidBrush f = new SolidBrush(Color.Red);  
+if (s%4==1)  
+{  
+x1 = e.X;  y1 = e.Y;  
+}  
+if (s % 4 == 2)  
+{  
+x2 = e.X;  y2 = e.Y;  
+}  
+if (s % 4 == 3)  
+{  
+x3 = e.X;  y3 = e.Y;  
+p1 = new Poi nt(x1, y1);  
+p2 = new Point(x2, y2);  
+p3 = new Point(x3, y3);  
+Point[] n = { p1, p2, p3 };  
+g.DrawPolygon(p, n);  
+}  
+if (s%4==0)  
+{  
+Point[] n = { p1, p2, p3 };  
+g.FillPolygon(f, n);  
+}  
+}  

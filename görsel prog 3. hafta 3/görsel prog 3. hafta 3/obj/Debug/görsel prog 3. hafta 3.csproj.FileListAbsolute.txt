@@ -1,0 +1,10 @@
+C:\Users\kerem\Desktop\görsel prog 3. hafta 3\görsel prog 3. hafta 3\bin\Debug\görsel_prog_3.hafta_3.exe.config
+C:\Users\kerem\Desktop\görsel prog 3. hafta 3\görsel prog 3. hafta 3\bin\Debug\görsel_prog_3.hafta_3.exe
+C:\Users\kerem\Desktop\görsel prog 3. hafta 3\görsel prog 3. hafta 3\bin\Debug\görsel_prog_3.hafta_3.pdb
+C:\Users\kerem\Desktop\görsel prog 3. hafta 3\görsel prog 3. hafta 3\obj\Debug\görsel prog 3. hafta 3.csproj.AssemblyReference.cache
+C:\Users\kerem\Desktop\görsel prog 3. hafta 3\görsel prog 3. hafta 3\obj\Debug\görsel_prog_3.hafta_3.Form1.resources
+C:\Users\kerem\Desktop\görsel prog 3. hafta 3\görsel prog 3. hafta 3\obj\Debug\görsel_prog_3.hafta_3.Properties.Resources.resources
+C:\Users\kerem\Desktop\görsel prog 3. hafta 3\görsel prog 3. hafta 3\obj\Debug\görsel prog 3. hafta 3.csproj.GenerateResource.cache
+C:\Users\kerem\Desktop\görsel prog 3. hafta 3\görsel prog 3. hafta 3\obj\Debug\görsel prog 3. hafta 3.csproj.CoreCompileInputs.cache
+C:\Users\kerem\Desktop\görsel prog 3. hafta 3\görsel prog 3. hafta 3\obj\Debug\görsel_prog_3.hafta_3.exe
+C:\Users\kerem\Desktop\görsel prog 3. hafta 3\görsel prog 3. hafta 3\obj\Debug\görsel_prog_3.hafta_3.pdb

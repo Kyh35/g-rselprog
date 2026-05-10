@@ -1,0 +1,78 @@
+📁 03.03.26-1:
+  - ListBox İşlemleri, ComboBox İşlemleri, Buton Tıklama, Koşullu İfadeler (If-Else), Seçim Kutuları (Radio/Check)
+
+📁 10.03:
+  - ListBox İşlemleri, Döngüler, Hata Yakalama (Try-Catch), Buton Tıklama, Koşullu İfadeler (If-Else), Mesaj Kutusu
+
+📁 14.04:
+  - ListBox İşlemleri, Çizim/Grafik ve Fare Olayları, Döngüler, Rastgele Sayı (Random), Diziler (Arrays), Buton Tıklama, Koşullu İfadeler (If-Else), Timer (Zamanlayıcı)
+
+📁 14.04-2:
+  - Döngüler, Rastgele Sayı (Random), Diziler (Arrays), Buton Tıklama, Koşullu İfadeler (If-Else)
+
+📁 17.03:
+  - Mesaj Kutusu, Buton Tıklama, Çoklu Formlar
+
+📁 17.03-2:
+  - Çoklu Formlar, Rastgele Sayı (Random), Buton Tıklama, Koşullu İfadeler (If-Else), Mesaj Kutusu
+
+📁 17.03-3:
+  - Timer (Zamanlayıcı), Koşullu İfadeler (If-Else), Buton Tıklama, Mesaj Kutusu
+
+📁 17.03-4:
+  - Koşullu İfadeler (If-Else), Buton Tıklama
+
+📁 21.04:
+  - ListBox İşlemleri, Rastgele Sayı (Random), Koşullu İfadeler (If-Else), Buton Tıklama, Timer (Zamanlayıcı), Mesaj Kutusu
+
+📁 21.04-2:
+  - Çoklu Formlar, Rastgele Sayı (Random), Koşullu İfadeler (If-Else), Buton Tıklama, Timer (Zamanlayıcı)
+
+📁 24.04internet:
+  - Diziler (Arrays), Hata Yakalama (Try-Catch)
+
+📁 27.02.2026:
+  - Buton Tıklama
+
+📁 28.04:
+  - Çizim/Grafik ve Fare Olayları, Çoklu Formlar, GDI+ Grafik Çizimi, Koşullu İfadeler (If-Else), Diziler (Arrays), Buton Tıklama, Timer (Zamanlayıcı)
+
+📁 28.04 lab:
+  - Timer (Zamanlayıcı), GDI+ Grafik Çizimi, Rastgele Sayı (Random)
+
+📁 3.10-1:
+  - ListBox İşlemleri, Döngüler, Rastgele Sayı (Random), Diziler (Arrays), Buton Tıklama, Koşullu İfadeler (If-Else)
+
+📁 31.03:
+  - Döngüler, Rastgele Sayı (Random), Koşullu İfadeler (If-Else), Hata Yakalama (Try-Catch), Buton Tıklama, Timer (Zamanlayıcı), Mesaj Kutusu
+
+📁 4.1(ler):
+  - Hata Yakalama (Try-Catch), Buton Tıklama, Mesaj Kutusu, Koşullu İfadeler (If-Else), Switch-Case
+
+📁 4.2:
+  - Switch-Case, Koşullu İfadeler (If-Else), Buton Tıklama, Mesaj Kutusu
+
+📁 7.4:
+  - Döngüler, Diziler (Arrays), Buton Tıklama, Koşullu İfadeler (If-Else), Mesaj Kutusu
+
+📁 ;):
+  - Timer (Zamanlayıcı)
+
+📁 görsel prog 3. hafta 3:
+  - Çizim/Grafik ve Fare Olayları, Buton Tıklama
+
+📁 görsel prog 3.4:
+  - Buton Tıklama
+
+📁 görsel prog 3.5:
+  - Buton Tıklama
+
+📁 görsel prog 3.hafta:
+  - Buton Tıklama
+
+📁 uygulama1:
+  - Seçim Kutuları (Radio/Check), Koşullu İfadeler (If-Else), Buton Tıklama, Mesaj Kutusu
+
+📁 WindowsFormsApp1:
+  - Çizim/Grafik ve Fare Olayları, Döngüler, Rastgele Sayı (Random), GDI+ Grafik Çizimi, Diziler (Arrays), Hata Yakalama (Try-Catch), Buton Tıklama, Koşullu İfadeler (If-Else), Mesaj Kutusu, Timer (Zamanlayıcı)
+

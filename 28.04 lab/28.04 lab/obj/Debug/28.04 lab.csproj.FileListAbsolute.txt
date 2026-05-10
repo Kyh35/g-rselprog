@@ -1,0 +1,10 @@
+C:\Users\kerem\Desktop\28.04 lab\28.04 lab\bin\Debug\28.04 lab.exe.config
+C:\Users\kerem\Desktop\28.04 lab\28.04 lab\bin\Debug\28.04 lab.exe
+C:\Users\kerem\Desktop\28.04 lab\28.04 lab\bin\Debug\28.04 lab.pdb
+C:\Users\kerem\Desktop\28.04 lab\28.04 lab\obj\Debug\28.04 lab.csproj.AssemblyReference.cache
+C:\Users\kerem\Desktop\28.04 lab\28.04 lab\obj\Debug\_28._04_lab.Form1.resources
+C:\Users\kerem\Desktop\28.04 lab\28.04 lab\obj\Debug\_28._04_lab.Properties.Resources.resources
+C:\Users\kerem\Desktop\28.04 lab\28.04 lab\obj\Debug\28.04 lab.csproj.GenerateResource.cache
+C:\Users\kerem\Desktop\28.04 lab\28.04 lab\obj\Debug\28.04 lab.csproj.CoreCompileInputs.cache
+C:\Users\kerem\Desktop\28.04 lab\28.04 lab\obj\Debug\28.04 lab.exe
+C:\Users\kerem\Desktop\28.04 lab\28.04 lab\obj\Debug\28.04 lab.pdb

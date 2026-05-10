@@ -1,0 +1,11 @@
+C:\Users\kerem\Desktop\4.2\4.2\bin\Debug\4.2.exe.config
+C:\Users\kerem\Desktop\4.2\4.2\bin\Debug\4.2.exe
+C:\Users\kerem\Desktop\4.2\4.2\bin\Debug\4.2.pdb
+C:\Users\kerem\Desktop\4.2\4.2\obj\Debug\4.2.csproj.AssemblyReference.cache
+C:\Users\kerem\Desktop\4.2\4.2\obj\Debug\_4._2.Form1.resources
+C:\Users\kerem\Desktop\4.2\4.2\obj\Debug\_4._2.Properties.Resources.resources
+C:\Users\kerem\Desktop\4.2\4.2\obj\Debug\4.2.csproj.GenerateResource.cache
+C:\Users\kerem\Desktop\4.2\4.2\obj\Debug\4.2.csproj.CoreCompileInputs.cache
+C:\Users\kerem\Desktop\4.2\4.2\obj\Debug\4.2.exe
+C:\Users\kerem\Desktop\4.2\4.2\obj\Debug\4.2.pdb
+C:\Users\kerem\Desktop\4.2\4.2\obj\Debug\_4._2.Form2.resources

@@ -1,0 +1,12 @@
+C:\Users\kerem\Desktop\Görsel Prog\21.04\21.04\bin\Debug\21.04.exe.config
+C:\Users\kerem\Desktop\Görsel Prog\21.04\21.04\bin\Debug\21.04.exe
+C:\Users\kerem\Desktop\Görsel Prog\21.04\21.04\bin\Debug\21.04.pdb
+C:\Users\kerem\Desktop\Görsel Prog\21.04\21.04\obj\Debug\21.04.csproj.AssemblyReference.cache
+C:\Users\kerem\Desktop\Görsel Prog\21.04\21.04\obj\Debug\_21._04.Form1.resources
+C:\Users\kerem\Desktop\Görsel Prog\21.04\21.04\obj\Debug\_21._04.Properties.Resources.resources
+C:\Users\kerem\Desktop\Görsel Prog\21.04\21.04\obj\Debug\21.04.csproj.GenerateResource.cache
+C:\Users\kerem\Desktop\Görsel Prog\21.04\21.04\obj\Debug\21.04.csproj.CoreCompileInputs.cache
+C:\Users\kerem\Desktop\Görsel Prog\21.04\21.04\obj\Debug\21.04.exe
+C:\Users\kerem\Desktop\Görsel Prog\21.04\21.04\obj\Debug\21.04.pdb
+C:\Users\kerem\Desktop\Görsel Prog\21.04\21.04\obj\Debug\_21._04.Form2.resources
+C:\Users\kerem\Desktop\Görsel Prog\21.04\21.04\obj\Debug\_21._04.Form3.resources

@@ -1,0 +1,11 @@
+C:\Users\kerem\Desktop\Görsel Prog\7.4\7.4\bin\Debug\7.4.exe.config
+C:\Users\kerem\Desktop\Görsel Prog\7.4\7.4\bin\Debug\7.4.exe
+C:\Users\kerem\Desktop\Görsel Prog\7.4\7.4\bin\Debug\7.4.pdb
+C:\Users\kerem\Desktop\Görsel Prog\7.4\7.4\obj\Debug\7.4.csproj.AssemblyReference.cache
+C:\Users\kerem\Desktop\Görsel Prog\7.4\7.4\obj\Debug\_7._4.Form1.resources
+C:\Users\kerem\Desktop\Görsel Prog\7.4\7.4\obj\Debug\_7._4.Properties.Resources.resources
+C:\Users\kerem\Desktop\Görsel Prog\7.4\7.4\obj\Debug\7.4.csproj.GenerateResource.cache
+C:\Users\kerem\Desktop\Görsel Prog\7.4\7.4\obj\Debug\7.4.csproj.CoreCompileInputs.cache
+C:\Users\kerem\Desktop\Görsel Prog\7.4\7.4\obj\Debug\7.4.exe
+C:\Users\kerem\Desktop\Görsel Prog\7.4\7.4\obj\Debug\7.4.pdb
+C:\Users\kerem\Desktop\Görsel Prog\7.4\7.4\obj\Debug\_7._4.Form2.resources

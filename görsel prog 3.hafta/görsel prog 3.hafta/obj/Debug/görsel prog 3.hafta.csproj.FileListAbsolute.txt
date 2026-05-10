@@ -1,0 +1,10 @@
+C:\Users\kerem\Desktop\görsel prog 3.hafta\görsel prog 3.hafta\bin\Debug\görsel prog 3.hafta.exe.config
+C:\Users\kerem\Desktop\görsel prog 3.hafta\görsel prog 3.hafta\bin\Debug\görsel prog 3.hafta.exe
+C:\Users\kerem\Desktop\görsel prog 3.hafta\görsel prog 3.hafta\bin\Debug\görsel prog 3.hafta.pdb
+C:\Users\kerem\Desktop\görsel prog 3.hafta\görsel prog 3.hafta\obj\Debug\görsel prog 3.hafta.csproj.AssemblyReference.cache
+C:\Users\kerem\Desktop\görsel prog 3.hafta\görsel prog 3.hafta\obj\Debug\görsel_prog_3.hafta.Properties.Resources.resources
+C:\Users\kerem\Desktop\görsel prog 3.hafta\görsel prog 3.hafta\obj\Debug\görsel prog 3.hafta.csproj.GenerateResource.cache
+C:\Users\kerem\Desktop\görsel prog 3.hafta\görsel prog 3.hafta\obj\Debug\görsel prog 3.hafta.csproj.CoreCompileInputs.cache
+C:\Users\kerem\Desktop\görsel prog 3.hafta\görsel prog 3.hafta\obj\Debug\görsel prog 3.hafta.exe
+C:\Users\kerem\Desktop\görsel prog 3.hafta\görsel prog 3.hafta\obj\Debug\görsel prog 3.hafta.pdb
+C:\Users\kerem\Desktop\görsel prog 3.hafta\görsel prog 3.hafta\obj\Debug\görsel_prog_3.hafta.Toplma.resources

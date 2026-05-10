@@ -1,0 +1,10 @@
+C:\Users\kerem\Desktop\Görsel Prog\14.04-2\14.04-2\bin\Debug\14.04-2.exe.config
+C:\Users\kerem\Desktop\Görsel Prog\14.04-2\14.04-2\bin\Debug\14.04-2.exe
+C:\Users\kerem\Desktop\Görsel Prog\14.04-2\14.04-2\bin\Debug\14.04-2.pdb
+C:\Users\kerem\Desktop\Görsel Prog\14.04-2\14.04-2\obj\Debug\14.04-2.csproj.AssemblyReference.cache
+C:\Users\kerem\Desktop\Görsel Prog\14.04-2\14.04-2\obj\Debug\_14._04_2.Form1.resources
+C:\Users\kerem\Desktop\Görsel Prog\14.04-2\14.04-2\obj\Debug\_14._04_2.Properties.Resources.resources
+C:\Users\kerem\Desktop\Görsel Prog\14.04-2\14.04-2\obj\Debug\14.04-2.csproj.GenerateResource.cache
+C:\Users\kerem\Desktop\Görsel Prog\14.04-2\14.04-2\obj\Debug\14.04-2.csproj.CoreCompileInputs.cache
+C:\Users\kerem\Desktop\Görsel Prog\14.04-2\14.04-2\obj\Debug\14.04-2.exe
+C:\Users\kerem\Desktop\Görsel Prog\14.04-2\14.04-2\obj\Debug\14.04-2.pdb

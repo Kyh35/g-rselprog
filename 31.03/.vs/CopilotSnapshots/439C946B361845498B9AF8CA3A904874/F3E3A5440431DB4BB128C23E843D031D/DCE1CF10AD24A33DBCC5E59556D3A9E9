@@ -1,0 +1,152 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace WindowsFormsApp1
+{
+    public partial class Form3 : Form
+    {
+        private Random random = new Random();
+        private int randomNumber;
+        private int remainingTime;
+        private int remainingAttempts;
+        private DateTime gameStartTime;
+
+        public Form3()
+        {
+            InitializeComponent();
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            StartGame();
+        }
+
+        private void StartGame()
+        {
+            randomNumber = random.Next(1, 101);
+            remainingTime = 60;
+            remainingAttempts = 8;
+            gameStartTime = DateTime.Now;
+
+            button1.Enabled = false;
+            button2.Enabled = true;
+            textBox1.Enabled = true;
+            textBox1.Text = "";
+            textBox1.Focus();
+
+            labelTime.Text = "60";
+            labelAttempts.Text = "8";
+            labelMessage.Text = "1-100 arasında bir sayı tahmin et!";
+            labelTime.ForeColor = Color.Black;
+
+            timer1.Start();
+        }
+
+        private void ResetGame()
+        {
+            timer1.Stop();
+            button1.Enabled = true;
+            button2.Enabled = false;
+            textBox1.Enabled = false;
+            textBox1.Text = "";
+            labelMessage.Text = "";
+            labelTime.ForeColor = Color.Black;
+            labelTime.Text = "60";
+            labelAttempts.Text = "8";
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            if (string.IsNullOrEmpty(textBox1.Text))
+            {
+                labelMessage.Text = "Lütfen bir sayı girin!";
+                return;
+            }
+
+            if (!int.TryParse(textBox1.Text, out int guess))
+            {
+                labelMessage.Text = "Geçerli bir sayı girin!";
+                textBox1.Text = "";
+                return;
+            }
+
+            if (guess < 1 || guess > 100)
+            {
+                labelMessage.Text = "Sayı 1-100 arasında olmalı!";
+                textBox1.Text = "";
+                return;
+            }
+
+            remainingAttempts--;
+            labelAttempts.Text = remainingAttempts.ToString();
+
+            if (guess == randomNumber)
+            {
+                int timeElapsed = 60 - remainingTime;
+                MessageBox.Show($"Doğru! Oyunu {timeElapsed} saniyede bitirdin!", "TEBRIKLER!");
+                ResetGame();
+            }
+            else if (guess < randomNumber)
+            {
+                labelMessage.Text = "Daha BÜYÜK bir sayı gir!";
+            }
+            else
+            {
+                labelMessage.Text = "Daha KÜÇÜK bir sayı gir!";
+            }
+
+            textBox1.Text = "";
+
+            if (remainingAttempts == 0)
+            {
+                MessageBox.Show($"Oyun bitti! Doğru cevap: {randomNumber}", "OYUN BİTTİ");
+                ResetGame();
+            }
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            if (!button2.Enabled)
+            {
+                ResetGame();
+                return;
+            }
+
+            DialogResult result = MessageBox.Show("Oyunu bitirmek ve pes etmek istiyor musunuz?", "OYUNU BİTİR", MessageBoxButtons.YesNo);
+
+            if (result == DialogResult.Yes)
+            {
+                this.Close();
+            }
+            else
+            {
+                ResetGame();
+            }
+        }
+
+        private void timer1_Tick(object sender, EventArgs e)
+        {
+            remainingTime--;
+            labelTime.Text = remainingTime.ToString();
+
+            if (remainingTime <= 10)
+            {
+                labelTime.ForeColor = Color.Red;
+            }
+
+            if (remainingTime == 0)
+            {
+                timer1.Stop();
+                MessageBox.Show($"Zaman bitti! Doğru cevap: {randomNumber}", "OYUN BİTTİ");
+                ResetGame();
+            }
+        }
+    }
+}
